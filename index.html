@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiesta de la Antioqueñidad - Guatapé</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff0000 0%, #87cefa 100%);
+        margin: 0;
+        padding: 0;
+        color: white;
+        overflow-x: hidden;
+    }
+
+    /* Efecto de texto neón */
+    header {
+        text-align: center;
+        padding: 40px 20px;
+        background: rgba(0,0,0,0.7);
+        animation: fadeInDown 1.2s ease-out;
+        box-shadow: 0 0 30px rgba(255,255,255,0.5);
+    }
+
+    header h1 {
+        font-size: 3.5em;
+        text-shadow: 0 0 10px #fff, 0 0 20px #ff0000, 0 0 30px #87cefa;
+        animation: neonGlow 1.5s infinite alternate;
+    }
+
+    header h3 {
+        font-size: 1.5em;
+        margin-top: 10px;
+        text-shadow: 0 0 5px #000;
+    }
+
+    @keyframes neonGlow {
+        from { text-shadow: 0 0 10px #fff, 0 0 20px #ff0000, 0 0 30px #87cefa; }
+        to { text-shadow: 0 0 20px #fff, 0 0 30px #ff0000, 0 0 40px #87cefa; }
+    }
+
+    section {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    h2 {
+        border-left: 6px solid white;
+        padding-left: 12px;
+        margin-top: 40px;
+        font-size: 2em;
+        text-shadow: 0 0 5px black;
+        animation: slideIn 1s ease;
+    }
+
+    p {
+        line-height: 1.6em;
+        font-size: 1.1em;
+        animation: fadeIn 1.5s ease;
+    }
+
+    /* Tarjetas animadas */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        margin-top: 20px;
+    }
+
+    .card {
+        background: rgba(0,0,0,0.5);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+        transform: translateY(50px);
+        opacity: 0;
+        animation: fadeUp 1s ease forwards;
+    }
+
+    .card:nth-child(1) { animation-delay: 0.2s; }
+    .card:nth-child(2) { animation-delay: 0.4s; }
+    .card:nth-child(3) { animation-delay: 0.6s; }
+
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        transition: transform 0.5s;
+    }
+
+    .card:hover img {
+        transform: scale(1.1);
+    }
+
+    .card p {
+        padding: 15px;
+    }
+
+    /* Botón animado */
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 25px;
+        background: linear-gradient(90deg, #ff0000, #87cefa);
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 30px;
+        box-shadow: 0 0 15px rgba(255,255,255,0.6);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 25px rgba(255,255,255,0.9);
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: rgba(0,0,0,0.7);
+        margin-top: 40px;
+        font-size: 0.9em;
+    }
+
+    /* Animaciones */
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    @keyframes fadeInDown {
+        from {opacity: 0; transform: translateY(-20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeUp {
+        to {transform: translateY(0); opacity: 1;}
+    }
+
+    @keyframes slideIn {
+        from {opacity: 0; transform: translateX(-30px);}
+        to {opacity: 1; transform: translateX(0);}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>FIESTA DE LA ANTIOQUEÑIDAD 2025</h1>
+    <h3>Municipio de Guatapé - Antioquia</h3>
+</header>
+
+<section>
+    <h2>Historia y Cultura</h2>
+    <p>Guatapé es uno de los municipios más pintorescos de Colombia, famoso por sus coloridas fachadas y la imponente Piedra del Peñol. Fundado en 1811, ha conservado sus tradiciones campesinas y su encanto colonial. Es un destino turístico clave gracias a su embalse, su arquitectura y su cultura antioqueña.</p>
+
+    <a class="btn" href="https://es.wikipedia.org/wiki/Guatap%C3%A9" target="_blank">Más sobre Guatapé</a>
+
+    <h2>Platos Típicos</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://i.ytimg.com/vi/1n6bq4wfoSU/maxresdefault.jpg""Bandeja Paisa">
+            <p><strong>Bandeja Paisa:</strong> Frijoles, arroz, carne, huevo, aguacate y chicharrón, todo en una abundante porción.</p>
+        </div>
+        <div class="card">
+            <img src="https://cdn.colombia.com/gastronomia/2018/11/16/sancocho-de-carne-1593-0.gif" alt="Sancocho de Pescado">
+            <p><strong>Sancocho de Pescado:</strong> Preparado con pescado fresco del embalse, acompañado de plátano, yuca y verduras.</p>
+        </div>
+        <div class="card">
+            <img src="https://heraldodemexico.com.mx/u/fotografias/m/2024/5/7/f1280x720-936920_1068595_5050.jpg" alt="Arepa de Queso">
+            <p><strong>Arepa de Queso:</strong> Masa de maíz rellena de queso, asada hasta quedar dorada y crujiente.</p>
+        </div>
+    </div>
+
+    <h2>Lugares Turísticos</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://www.journeyera.com/wp-content/uploads/2018/07/la-piedra-del-penol-guatapae-rock-0042.jpg" alt="Piedra del Peñol">
+            <p><strong>Piedra del Peñol:</strong> Monolito de 220 metros con 740 escalones para disfrutar de vistas impresionantes.</p>
+        </div>
+        <div class="card">
+            <img src="https://jotapardo.com/wp-content/uploads/elopement-wedding-in-guatape-penol-colombia-piedra-del-penol-travel-to-Guatape-town.jpeg" alt="Calles Coloridas">
+            <p><strong>Calles Coloridas:</strong> Llenas de zócalos pintados que cuentan historias y reflejan la vida del pueblo.</p>
+        </div>
+        <div class="card">
+            <img src="https://c1.staticflickr.com/9/8179/7904005776_208721eaaf_b.jpg" alt="Embalse de Guatapé">
+            <p><strong>Embalse de Guatapé:</strong> Ideal para paseos en lancha, kayak y deportes acuáticos en un paisaje único.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 Fiesta de la Antioqueñidad - Guatapé | Diseño futurista con animaciones
+</footer>
+
+</body>
+</html>
